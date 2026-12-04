@@ -1,6 +1,6 @@
 # 复刻grandMA3 onPC 4Port / 8Port Node 4k硬件
 
-本仓库收录 grandMA3 onPC 4Port / 8Port Node 4k 的 PCB 硬件复刻工程，由 Yuan1906 发布。
+本仓库收录 grandMA3 onPC 4Port / 8Port Node 4k 的 PCB 硬件复刻工程，由 LUMEN-Commune 发布。
 
 ## 8Port 外壳与硬件实拍
 
